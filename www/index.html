@@ -388,6 +388,100 @@ svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-l
 .lstar.s1{width:13px;height:13px;align-self:flex-start;margin-top:2px;animation:twinkle 3.2s ease-in-out infinite}
 .lstar.s2{width:9px;height:9px;fill:#ffd1e8;align-self:flex-end;margin-bottom:6px;animation:twinkle 4.1s ease-in-out infinite 1s}
 .lstar{fill:#fff;opacity:.85}
+
+/* compact top bar */
+.topbar{display:flex;align-items:center;gap:6px;margin:0 0 12px}
+.topbar .brand.logo{height:40px;flex:none;gap:0}
+.topbar .brand.logo span{font-size:30px;padding:2px 2px 6px}
+.topbar .lstar.s1{width:9px;height:9px;margin-top:0}
+.topbar .lstar.s2{display:none}
+.topbar .views{flex:1;display:flex;gap:3px;margin:0;padding:3px;border-radius:14px;min-width:0}
+.topbar .vbtn{flex:0 0 38px;height:36px;padding:0;gap:6px;border-radius:11px;transition:flex .25s}
+.topbar .vbtn span{display:none;white-space:nowrap;overflow:hidden}
+.topbar .vbtn.on{flex:1 1 auto;padding:0 10px}
+.topbar .vbtn.on span{display:inline}
+.topbar .vbtn.on.v-hab{background:#5fe0b426;color:var(--done)}
+.topbar .bk{flex:none;width:30px}
+.app{padding-top:calc(env(safe-area-inset-top) + 10px)!important}
+.weekbar{margin-top:0}
+.weekbar h1{font-size:20px}
+.nav{width:38px;height:38px;border-radius:12px;font-size:20px}
+.sub{margin:4px 0 2px;font-size:13px}
+.progress{height:6px;margin:6px 0 12px}
+.vtitle{font-size:20px;margin:2px 0 10px}
+/* habits */
+.habtop{display:flex;align-items:center;gap:14px;padding:12px 14px}
+.habtop .ring{width:64px;height:64px;flex:none}
+.habtop .ring text{fill:var(--text);font-size:14px;font-weight:800;font-family:system-ui,sans-serif}
+.habtop b{display:block;font-size:15px}
+.habtop small{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:12.5px;margin-top:4px}
+.habtop small svg,.hname small svg{width:13px;height:13px;color:var(--p3);fill:#ffb35c33}
+.habtop.all{border-color:#5fe0b466}
+.hab{padding:10px 0 12px;border-top:1px solid #ffffff0d}
+.hab:first-child{border-top:0}
+.hrow{display:flex;align-items:center;gap:12px}
+.hcheck{flex:none;width:44px;height:44px;border-radius:15px;border:2px solid var(--hc);display:grid;place-items:center;transition:.2s;background:transparent}
+.hcheck svg{width:22px;height:22px;stroke:#0d1330;stroke-width:3.2;fill:none;opacity:0;transform:scale(.5);transition:.2s}
+.hab.on .hcheck{background:var(--hc);box-shadow:0 4px 16px -4px var(--hc)}
+.hab.on .hcheck svg{opacity:1;transform:none}
+.hname{flex:1;min-width:0;text-align:left}
+.hname b{display:block;font-size:16px;word-break:break-word}
+.hname small{display:flex;align-items:center;gap:4px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;margin-top:3px}
+.hname em{font-style:normal;font-weight:800;color:var(--hc)}
+.hweek{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px}
+.hd{display:flex;flex-direction:column;align-items:center;gap:4px;padding:2px 0}
+.hd span{font-size:10.5px;font-weight:700;color:#6f78ad}
+.hd i{width:24px;height:24px;border-radius:9px;border:1.5px solid #ffffff1c;background:#ffffff08;transition:.2s}
+.hd.on i{background:var(--hc);border-color:var(--hc)}
+.hd.today span{color:var(--hc)}
+.hd.today i{border-color:var(--hc)}
+.hd:disabled{opacity:.35}
+.hcols{display:flex;gap:10px}
+.hcol{width:36px;height:36px;border-radius:50%;background:var(--hc);border:3px solid transparent}
+.hcol.on{border-color:#fff}
+.hgoal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.hgoal .chip{height:42px}
+.hgoal .chip.on{background:var(--pink);border-color:var(--pink);color:#2a0d1c}
+.hmap{display:flex;gap:8px}
+.hml{display:grid;grid-template-rows:repeat(7,1fr);gap:4px}
+.hml span{font-size:10px;color:#6f78ad;font-weight:700;display:grid;place-items:center;height:22px}
+.hmg{flex:1;display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,22px);gap:4px}
+.hm{border-radius:6px;background:#ffffff0a;border:1px solid #ffffff12}
+.hm.on{background:var(--hc);border-color:var(--hc)}
+.hm.today{outline:2px solid var(--hc);outline-offset:1px}
+.hm:disabled{opacity:.25}
+.hstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.hstats div{background:var(--card);border-radius:14px;padding:10px;text-align:center}
+.hstats b{display:block;font-size:20px}
+.hstats small{color:var(--muted);font-size:11.5px}
+
+/* settings button + sheet */
+.topbar .bk{flex:none;width:38px;height:38px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--pink2)}
+.topbar .bk svg{width:20px;height:20px}
+.topbar .bk:active{transform:scale(.94)}
+.sethead{display:flex;align-items:center;gap:10px;margin:2px 0 8px}
+.sethead svg{width:22px;height:22px;color:var(--pink2)}
+.sethead h3{margin:0;font-size:20px}
+#remNote:empty{display:none}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.sec summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:pointer;min-height:60px}
+.sec summary::-webkit-details-marker{display:none}
+.sic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center}
+.sic svg{width:20px;height:20px}
+.sic.c-p1{background:#ff5c8a24;color:var(--p1)}
+.sic.c-xp{background:#c08cff24;color:var(--xp)}
+.sic.c-buy{background:#66d9e824;color:var(--buy)}
+.st{flex:1;min-width:0}
+.st b{display:block;font-size:15.5px}
+.st small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.sec .chev{flex:none;width:20px;height:20px;color:var(--muted);transition:transform .2s}
+.sec[open] .chev{transform:rotate(180deg)}
+.sec[open] summary{border-bottom:1px solid #ffffff0d}
+.secb{padding:4px 14px 14px}
+.secb .remtog{background:#0d133066;margin-top:8px}
+.secb .remtimes .chip{background:#0d133066}
+.secb .remtimes .chip.on{background:var(--pink)}
+.secb .bkbox{background:#0d133066}
 </style>
 </head>
 <body>
@@ -408,16 +502,25 @@ svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-l
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7M20 4v4.7h-4.7M20 12a8 8 0 0 1-13.7 5.6L4 15.3M4 20v-4.7h4.7"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.3 2.4-5.4 3.6-8.3.4 1.8 1.4 3 2.6 3.6C11.9 7.4 12.9 4.8 15 3c-.3 3.1 3.5 5.4 3.5 11.2 0 4-2.7 6.8-6.5 6.8z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.5 7.5 0 0 0-2.6-1.5L14.1 2.5h-4.2l-.4 2.5a7.5 7.5 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.4 2.3-.9a7.5 7.5 0 0 0 2.6 1.5l.4 2.5h4.2l.4-2.5a7.5 7.5 0 0 0 2.6-1.5l2.3.9 2-3.4z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16.5a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zM12 12h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.9-7 9.5-4.1-1.6-7-5.3-7-9.5V6zM9 12l2 2 4-4"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
   <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
 </svg>
 <div class="bgfx" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><s style="left:43%;top:21%;animation-delay:2.4s;animation-duration:3.1s;"></s><s style="left:14%;top:48%;animation-delay:3.5s;animation-duration:5.7s;width:3px;height:3px;"></s><s style="left:13%;top:57%;animation-delay:2.5s;animation-duration:3.7s;"></s><s style="left:9%;top:74%;animation-delay:0.7s;animation-duration:3.7s;"></s><s style="left:9%;top:75%;animation-delay:3.5s;animation-duration:3.1s;width:3px;height:3px;"></s><s style="left:73%;top:19%;animation-delay:1.7s;animation-duration:3.4s;width:3px;height:3px;"></s><s style="left:41%;top:73%;animation-delay:4.9s;animation-duration:3.5s;"></s><s style="left:83%;top:26%;animation-delay:2.2s;animation-duration:4.6s;width:3px;height:3px;"></s><s style="left:9%;top:81%;animation-delay:1.2s;animation-duration:5.0s;"></s><s style="left:42%;top:61%;animation-delay:3.5s;animation-duration:4.4s;width:3px;height:3px;"></s><s style="left:25%;top:91%;animation-delay:4.7s;animation-duration:3.2s;"></s><s style="left:65%;top:45%;animation-delay:4.4s;animation-duration:3.9s;"></s><s style="left:17%;top:67%;animation-delay:2.5s;animation-duration:5.3s;width:3px;height:3px;"></s><s style="left:64%;top:55%;animation-delay:0.2s;animation-duration:5.0s;"></s><s style="left:75%;top:42%;animation-delay:2.0s;animation-duration:4.1s;"></s><s style="left:60%;top:10%;animation-delay:5.0s;animation-duration:5.8s;"></s><s style="left:87%;top:10%;animation-delay:0.4s;animation-duration:5.1s;"></s><s style="left:89%;top:59%;animation-delay:1.7s;animation-duration:4.2s;"></s></div>
 <div class="app">
-  <div class="brandrow"><div class="brand logo" aria-label="سعي"><svg class="lstar s1" viewBox="0 0 24 24"><path d="M12 2c.9 5.5 3 7.6 8.5 8.5-5.5.9-7.6 3-8.5 8.5-.9-5.5-3-7.6-8.5-8.5C9 9.6 11.1 7.5 12 2z"/></svg><span>سعي</span><svg class="lstar s2" viewBox="0 0 24 24"><path d="M12 2c.9 5.5 3 7.6 8.5 8.5-5.5.9-7.6 3-8.5 8.5-.9-5.5-3-7.6-8.5-8.5C9 9.6 11.1 7.5 12 2z"/></svg></div><button class="bk" id="bkBtn" aria-label="Backup and restore"><svg><use href="#i-dots"/></svg></button></div>
-  <div class="views" id="views">
-    <button class="vbtn v-week" data-v="week"><svg><use href="#i-cal"/></svg>Week</button>
-    <button class="vbtn v-buy" data-v="buy"><svg><use href="#i-cart"/></svg>To buy</button>
-    <button class="vbtn v-exp" data-v="exp"><svg><use href="#i-spark"/></svg>New exp</button>
+  <div class="topbar">
+    <div class="brand logo" aria-label="سعي"><svg class="lstar s1" viewBox="0 0 24 24"><path d="M12 2c.9 5.5 3 7.6 8.5 8.5-5.5.9-7.6 3-8.5 8.5-.9-5.5-3-7.6-8.5-8.5C9 9.6 11.1 7.5 12 2z"/></svg><span>سعي</span><svg class="lstar s2" viewBox="0 0 24 24"><path d="M12 2c.9 5.5 3 7.6 8.5 8.5-5.5.9-7.6 3-8.5 8.5-.9-5.5-3-7.6-8.5-8.5C9 9.6 11.1 7.5 12 2z"/></svg></div>
+    <div class="views" id="views">
+      <button class="vbtn v-week" data-v="week" aria-label="Week"><svg><use href="#i-cal"/></svg><span>Week</span></button>
+      <button class="vbtn v-hab" data-v="hab" aria-label="Habits"><svg><use href="#i-loop"/></svg><span>Habits</span></button>
+      <button class="vbtn v-buy" data-v="buy" aria-label="To buy"><svg><use href="#i-cart"/></svg><span>To buy</span></button>
+      <button class="vbtn v-exp" data-v="exp" aria-label="New exp"><svg><use href="#i-spark"/></svg><span>New exp</span></button>
+    </div>
+    <button class="bk" id="bkBtn" aria-label="Settings"><svg><use href="#i-gear"/></svg></button>
   </div>
   <div id="vWeek">
   <div class="weekbar">
@@ -430,6 +533,7 @@ svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-l
   <div class="days" id="days"></div>
   <div id="list"></div>
   </div>
+  <div id="vHab" hidden></div>
   <div id="vBuy" hidden></div>
   <div id="vExp" hidden></div>
 </div>
@@ -485,26 +589,47 @@ svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-l
 
 <div class="sheet" id="bkSheet"><div class="in">
   <div class="grab"></div>
-  <h3 class="bkh">Reminders</h3>
-  <div class="bknote">Get a notification when you still have <b style="color:var(--p1)">Do now</b> or <b style="color:var(--p3)">Quick</b> tasks not done.</div>
-  <button class="remtog" id="remTog"><span>Urgent task reminders</span><i></i></button>
-  <div class="lbl">How often</div>
-  <div class="remtimes" id="remMode" style="grid-template-columns:repeat(4,1fr)"></div>
-  <div id="remTimesWrap"><div class="lbl">Remind me at</div>
-  <div class="remtimes" id="remTimes"></div></div>
-  <div class="bknote" id="remHours" style="margin-top:6px">Only between 8:00 and 22:00, never at night.</div>
-  <button class="remtog" id="g80Tog" style="margin-top:14px"><span>80/20 evening check</span><i></i></button>
-  <div class="bknote" style="margin-top:6px">Tells you how many tasks are left to reach 80% of your day, so you finish them or plan them for another day.</div>
-  <div class="remtimes" id="g80Times" style="grid-template-columns:repeat(4,1fr)"></div>
-  <div class="bknote" id="remNote" style="margin-top:8px"></div>
-  <h3 class="bkh" style="margin-top:22px">Backup</h3>
-  <div class="bknote">Copy this text and keep it somewhere safe (notes, a message to yourself). It holds all your tasks.</div>
-  <textarea class="bkbox" id="bkOut" readonly></textarea>
-  <div class="acts"><button class="act ok" id="bkCopy">Copy backup</button></div>
-  <h3 class="bkh" style="margin-top:22px">Restore</h3>
-  <div class="bknote">Paste a backup here. It replaces everything currently in the app.</div>
-  <textarea class="bkbox" id="bkIn" placeholder="Paste your backup…"></textarea>
-  <div class="acts"><button class="act" id="bkClose">Close</button><button class="act" id="bkRestore">Restore</button></div>
+  <div class="sethead"><svg><use href="#i-gear"/></svg><h3>Settings</h3></div>
+  <div class="bknote" id="remNote"></div>
+
+  <details class="sec">
+    <summary><span class="sic c-p1"><svg><use href="#i-bell"/></svg></span><span class="st"><b>Urgent reminders</b><small id="sumRem"></small></span><svg class="chev"><use href="#i-chev"/></svg></summary>
+    <div class="secb">
+      <div class="bknote">Get a notification when you still have <b style="color:var(--p1)">Do now</b> or <b style="color:var(--p3)">Quick</b> tasks not done.</div>
+      <button class="remtog" id="remTog"><span>Turn on</span><i></i></button>
+      <div class="lbl">How often</div>
+      <div class="remtimes" id="remMode" style="grid-template-columns:repeat(4,1fr)"></div>
+      <div id="remTimesWrap"><div class="lbl">Remind me at</div>
+      <div class="remtimes" id="remTimes"></div></div>
+      <div class="bknote" id="remHours" style="margin-top:6px">Only between 8:00 and 22:00, never at night.</div>
+    </div>
+  </details>
+
+  <details class="sec">
+    <summary><span class="sic c-xp"><svg><use href="#i-target"/></svg></span><span class="st"><b>80/20 evening check</b><small id="sumG80"></small></span><svg class="chev"><use href="#i-chev"/></svg></summary>
+    <div class="secb">
+      <div class="bknote">Tells you how many tasks are left to reach 80% of your day, so you finish them or plan them for another day.</div>
+      <button class="remtog" id="g80Tog"><span>Turn on</span><i></i></button>
+      <div class="lbl">Check at</div>
+      <div class="remtimes" id="g80Times" style="grid-template-columns:repeat(4,1fr)"></div>
+    </div>
+  </details>
+
+  <details class="sec">
+    <summary><span class="sic c-buy"><svg><use href="#i-shield"/></svg></span><span class="st"><b>Backup &amp; restore</b><small>Keep a copy of all your data</small></span><svg class="chev"><use href="#i-chev"/></svg></summary>
+    <div class="secb">
+      <div class="lbl">Backup</div>
+      <div class="bknote">Copy this text and keep it somewhere safe (notes, a message to yourself). It holds your tasks, habits, shopping list and experiences.</div>
+      <textarea class="bkbox" id="bkOut" readonly></textarea>
+      <div class="acts" style="margin-top:8px"><button class="act ok" id="bkCopy">Copy backup</button></div>
+      <div class="lbl" style="margin-top:18px">Restore</div>
+      <div class="bknote">Paste a backup here. It replaces everything currently in the app.</div>
+      <textarea class="bkbox" id="bkIn" placeholder="Paste your backup…"></textarea>
+      <div class="acts" style="margin-top:8px"><button class="act" id="bkRestore">Restore</button></div>
+    </div>
+  </details>
+
+  <div class="acts"><button class="act ok" id="bkClose">Close</button></div>
 </div></div>
 
 <div class="toast" id="toast"><svg class="tic" id="toastIc"></svg><span id="toastMsg"></span><button id="toastUndo" hidden>Undo</button></div>
@@ -521,11 +646,13 @@ try{tasks=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){tasks=[]}
 let buys=[],exps=[],settings={remind:true,remMode:'times',remTimes:[9,18],goal80:true,g80Time:20,goal:1000,view:'week',cats:['Room','Clothes','Skincare','Food','Other']};
 try{buys=JSON.parse(localStorage.getItem('myweek.buy'))||[]}catch(e){}
 try{exps=JSON.parse(localStorage.getItem('myweek.exp'))||[]}catch(e){}
+let habits=[];try{habits=JSON.parse(localStorage.getItem('myweek.hab'))||[]}catch(e){}
 try{settings=Object.assign(settings,JSON.parse(localStorage.getItem('myweek.set'))||{})}catch(e){}
 function save(){try{
   localStorage.setItem(KEY,JSON.stringify(tasks));
   localStorage.setItem('myweek.buy',JSON.stringify(buys));
   localStorage.setItem('myweek.exp',JSON.stringify(exps));
+  localStorage.setItem('myweek.hab',JSON.stringify(habits));
   localStorage.setItem('myweek.set',JSON.stringify(settings));
 }catch(e){}
   if(typeof scheduleReminders==='function'){clearTimeout(save._t);save._t=setTimeout(scheduleReminders,600)}
@@ -655,7 +782,8 @@ $('addForm').addEventListener('submit',e=>{
   if(view==='week') return;
   e.preventDefault();e.stopImmediatePropagation();
   const v=$('addInput').value.trim(); if(!v) return;
-  if(view==='buy') buys.push({id:uid(),text:v,done:false,cat:buyCat,order:Date.now()});
+  if(view==='hab') habits.push({id:uid(),text:v,color:HCOL[habits.length%HCOL.length],goal:7,done:{},order:Date.now()});
+  else if(view==='buy') buys.push({id:uid(),text:v,done:false,cat:buyCat,order:Date.now()});
   else exps.push({id:uid(),text:v,xp:xpSel,done:false,doneAt:null,order:Date.now()});
   $('addInput').value='';save();render();
 });
@@ -779,7 +907,7 @@ let restoreArmed=false;
 function closeBk(){hideLayer('bkSheet')}
 $('bkBtn').onclick=()=>{
   drawRem();
-  $('bkOut').value='MYWEEK2'+JSON.stringify({tasks,buys,exps,settings});
+  $('bkOut').value='MYWEEK2'+JSON.stringify({tasks,buys,exps,habits,settings});
   $('bkIn').value='';restoreArmed=false;
   $('bkRestore').textContent='Restore';$('bkRestore').classList.remove('warn');
   showLayer('bkSheet');
@@ -799,7 +927,7 @@ $('bkRestore').onclick=()=>{
   const okList=a=>Array.isArray(a)&&!a.some(t=>!t||typeof t.text!=='string'||!t.id);
   if(!data||!okList(data.tasks)||(data.buys&&!okList(data.buys))||(data.exps&&!okList(data.exps))){toast('That doesn\'t look like a backup','del');return}
   if(!restoreArmed){restoreArmed=true;$('bkRestore').textContent='Tap again to replace';$('bkRestore').classList.add('warn');return}
-  tasks=data.tasks;buys=data.buys||[];exps=data.exps||[];if(data.settings)settings=Object.assign(settings,data.settings);
+  tasks=data.tasks;buys=data.buys||[];exps=data.exps||[];habits=data.habits||habits;if(data.settings)settings=Object.assign(settings,data.settings);
   save();closeBk();render();toast('Backup restored','done');
 };
 
@@ -815,12 +943,12 @@ function toast(msg,kind,undo){
 $('toastUndo').onclick=()=>{if(lastDeleted){tasks.push(lastDeleted);lastDeleted=null;save();render()}$('toast').classList.remove('on')};
 
 /* ===== views ===== */
-let view=['week','buy','exp'].includes(settings.view)?settings.view:'week';
+let view=['week','hab','buy','exp'].includes(settings.view)?settings.view:'week';
 let xpSel=25, triedOpen=false, iItem=null, iKind=null;
 const XP=[10,25,50], XPN={10:'Small',25:'Medium',50:'Big'};
-const PH={week:'Write something to do…',buy:'Add something to buy…',exp:'Something new to try…'};
+const PH={hab:'New habit, e.g. Read 10 pages…',week:'Write something to do…',buy:'Add something to buy…',exp:'Something new to try…'};
 function render(){
-  ['week','buy','exp'].forEach(v=>{
+  ['week','hab','buy','exp'].forEach(v=>{
     $('v'+v[0].toUpperCase()+v.slice(1)).hidden=view!==v;
     document.querySelector('.vbtn.v-'+v).classList.toggle('on',view===v);
   });
@@ -831,7 +959,7 @@ function render(){
   $('tgtBuy').hidden=view!=='buy';
   $('addInput').placeholder=PH[view];
   document.querySelectorAll('#tgtExp button').forEach(b=>b.classList.toggle('on',+b.dataset.x===xpSel));
-  if(view==='week')renderWeek();else if(view==='buy')renderBuy();else renderExp();
+  if(view==='week')renderWeek();else if(view==='hab')renderHab();else if(view==='buy')renderBuy();else renderExp();
 }
 $('views').addEventListener('click',e=>{
   const b=e.target.closest('.vbtn');if(!b)return;
@@ -952,6 +1080,7 @@ $('vExp').addEventListener('click',e=>{
 /* ---- item sheet (buy / exp / goal) ---- */
 function drawI(){
   const t=iItem;let h='';
+  if(iKind==='hab'){ $('iBody').innerHTML=habSheetHTML(t); return; }
   if(iKind==='exp'){
     h+='<div class="lbl">Experience points</div><div class="chips3">'+XP.map(x=>`<button class="chip ${t.xp===x?'on':''}" data-x="${x}">${XPN[x]} +${x}</button>`).join('')+'</div>';
     if(t.done) h+='<div class="lbl">How was it? '+(t.rating?t.rating+'/10':'')+'</div><div class="rategrid">'+[1,2,3,4,5,6,7,8,9,10].map(r=>`<button class="chip ${t.rating===r?'on':''}" data-r="${r}">${r}</button>`).join('')+'</div>';
@@ -994,6 +1123,9 @@ function closeI(){
 $('iBody').addEventListener('click',e=>{
   const c=e.target.closest('button');if(!c)return;
   if(c.dataset.x){iItem.xp=+c.dataset.x;save();drawI();return}
+  if(c.dataset.hc){iItem.color=c.dataset.hc;save();drawI();return}
+  if(c.dataset.hg){iItem.goal=+c.dataset.hg;save();drawI();return}
+  if(c.dataset.hd){const k=c.dataset.hd;if(iItem.done[k])delete iItem.done[k];else iItem.done[k]=1;save();drawI();return}
   if(c.dataset.r){iItem.rating=iItem.rating===+c.dataset.r?null:+c.dataset.r;save();drawI();return}
   if(c.dataset.cat){iItem.cat=c.dataset.cat;save();drawI();return}
   if(c.dataset.g){settings.goal=+c.dataset.g;save();closeI();return}
@@ -1012,7 +1144,8 @@ $('iDel').onclick=()=>{
     if(buyFilter===c)buyFilter='all';iKind=null;iCat=null;save();
     hideLayer('iSheet');render();toast('Category deleted','del');return;
   }
-  if(iKind==='buy')buys=buys.filter(x=>x!==iItem);else exps=exps.filter(x=>x!==iItem);
+  if(iKind==='hab')habits=habits.filter(x=>x!==iItem);
+  else if(iKind==='buy')buys=buys.filter(x=>x!==iItem);else exps=exps.filter(x=>x!==iItem);
   iItem=null;save();closeI();toast('Deleted','del');
 };
 $('iOk').onclick=closeI;
@@ -1048,6 +1181,9 @@ const ln=(m,o)=>window.Capacitor.nativePromise(LN,m,o||{});
 const REM_TIMES=[8,9,12,15,18,21];
 function drawRem(){
   $('remTog').classList.toggle('on',!!settings.remind);
+  const mdS=settings.remMode||'times';
+  $('sumRem').textContent=!settings.remind?'Off':mdS==='times'?(settings.remTimes.length?'On · at '+settings.remTimes.map(h=>h+':00').join(', '):'On · no time chosen'):'On · every '+({30:'30 min',60:'hour',120:'2 hours'}[mdS]);
+  $('sumG80').textContent=settings.goal80?'On · at '+settings.g80Time+':00':'Off';
   const md=settings.remMode||'times';
   $('remMode').innerHTML=[[30,'30 min'],[60,'1 hour'],[120,'2 hours'],['times','Set times']].map(([v,l])=>`<button class="chip ${String(md)===String(v)?'on':''}" data-m="${v}" ${settings.remind?'':'disabled'}>${l}</button>`).join('');
   $('remTimesWrap').hidden=md!=='times';$('remHours').hidden=md==='times';
@@ -1176,6 +1312,81 @@ document.querySelector('.addin').addEventListener('mousedown',e=>{
 document.querySelector('.addin').addEventListener('click',e=>{
   if(kbWasOpen&&e.target.closest('button')&&document.activeElement!==$('addInput')){try{$('addInput').focus({preventScroll:true})}catch(x){$('addInput').focus()}}
 },false);
+
+/* ===== habits ===== */
+const HCOL=['#ff7eb6','#a98bff','#66d9e8','#ffb35c','#5fe0b4','#8ea2ff'];
+const DL=['M','T','W','T','F','S','S'];
+const dk=d=>key(d);
+function streakOf(h){
+  let d=today0(); if(!h.done[dk(d)]) d=addDays(d,-1);
+  let n=0; while(h.done[dk(d)]){n++;d=addDays(d,-1)}
+  return n;
+}
+function bestStreak(h){
+  const ks=Object.keys(h.done).sort(); let best=0,run=0,prev=null;
+  ks.forEach(k=>{const d=new Date(k+'T12:00:00');run=(prev&&Math.round((d-prev)/864e5)===1)?run+1:1;best=Math.max(best,run);prev=d});
+  return best;
+}
+function weekCount(h,mon){let n=0;for(let i=0;i<7;i++)if(h.done[dk(addDays(mon,i))])n++;return n}
+function ringSVG(done,total){
+  const r=26,c=2*Math.PI*r,f=total?done/total:0;
+  return `<svg class="ring" viewBox="0 0 64 64"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc2df"/><stop offset="1" stop-color="#b8a4ff"/></linearGradient></defs>
+  <circle cx="32" cy="32" r="${r}" stroke="#ffffff14" stroke-width="7" fill="none"/>
+  <circle cx="32" cy="32" r="${r}" stroke="url(#rg)" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c*(1-f)}" transform="rotate(-90 32 32)" style="transition:stroke-dashoffset .5s"/>
+  <text x="32" y="37" text-anchor="middle">${done}/${total}</text></svg>`;
+}
+function renderHab(){
+  const t0=today0(), tk=dk(t0), mon=mondayOf(t0);
+  const list=habits.slice().sort(byOrder);
+  const doneToday=list.filter(h=>h.done[tk]).length;
+  let h='<div class="vtitle">Habits</div>';
+  if(list.length){
+    const all=doneToday===list.length;
+    const msg=all?'All done today. AlhamdouliAllah':doneToday?`${list.length-doneToday} left for today, you've got this`:'A new day, a fresh start';
+    const top=Math.max(0,...list.map(streakOf));
+    h+=`<div class="card habtop ${all?'all':''}">${ringSVG(doneToday,list.length)}<div><b>${msg}</b><small><svg><use href="#i-flame"/></svg>Longest streak now: ${top} day${top===1?'':'s'}</small></div></div>`;
+  }
+  h+='<div class="card">';
+  if(!list.length) h+='<div class="empty" style="padding-top:8px">Add a habit you want to build, like Read 10 pages, Drink water or Morning walk.</div>';
+  h+=list.map(x=>{
+    const st=streakOf(x), wc=weekCount(x,mon), on=!!x.done[tk];
+    const dots=DL.map((l,i)=>{const d=addDays(mon,i),k=dk(d),fut=d>t0;
+      return `<button class="hd ${x.done[k]?'on':''} ${k===tk?'today':''}" data-a="hday" data-k="${k}" ${fut?'disabled':''} aria-label="${DAYS[i]}"><span>${l}</span><i></i></button>`}).join('');
+    return `<div class="hab ${on?'on':''}" data-id="${x.id}" style="--hc:${x.color}">
+      <div class="hrow"><button class="hcheck" data-a="htoday" aria-label="Done today"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+      <button class="hname" data-a="hopen"><b>${esc(x.text)}</b><small>${st?`<svg><use href="#i-flame"/></svg>${st} day${st===1?'':'s'}`:'No streak yet'} · ${wc}/${x.goal} this week${wc>=x.goal?' <em>Goal met</em>':''}</small></button></div>
+      <div class="hweek">${dots}</div></div>`;
+  }).join('');
+  h+='</div>';
+  $('vHab').innerHTML=h;
+}
+const MILE=[3,7,14,21,30,40,50,100];
+function toggleHab(x,k){
+  if(x.done[k]){delete x.done[k];save();render();return}
+  x.done[k]=1;save();render();
+  const st=streakOf(x);
+  if(k===dk(today0())&&MILE.includes(st)) toast(st+'-day streak! AlhamdouliAllah','done');
+  else toast('AlhamdouliAllah','done');
+}
+$('vHab').addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b||b.disabled)return;
+  const el=b.closest('.hab'), x=el&&habits.find(h=>h.id===el.dataset.id), a=b.dataset.a;
+  if(!x)return;
+  if(a==='htoday')toggleHab(x,dk(today0()));
+  else if(a==='hday')toggleHab(x,b.dataset.k);
+  else if(a==='hopen')openI(x,'hab');
+});
+function habSheetHTML(x){
+  const t0=today0(), start=addDays(mondayOf(t0),-28); let cells='';
+  for(let i=0;i<35;i++){const d=addDays(start,i),k=dk(d),fut=d>t0;
+    cells+=`<button class="hm ${x.done[k]?'on':''} ${k===dk(t0)?'today':''}" data-hd="${k}" ${fut?'disabled':''} title="${fmt(d)}"></button>`}
+  const total=Object.keys(x.done).length;
+  return `<div class="lbl">Colour</div><div class="hcols">${HCOL.map(c=>`<button class="hcol ${x.color===c?'on':''}" data-hc="${c}" style="--hc:${c}" aria-label="colour"></button>`).join('')}</div>
+  <div class="lbl">Days per week</div><div class="hgoal">${[1,2,3,4,5,6,7].map(g=>`<button class="chip ${x.goal===g?'on':''}" data-hg="${g}">${g}</button>`).join('')}</div>
+  <div class="lbl">Last 5 weeks <span style="text-transform:none;font-weight:600">· tap a day to fix it</span></div>
+  <div class="hmap" style="--hc:${x.color}"><div class="hml">${DL.map(l=>`<span>${l}</span>`).join('')}</div><div class="hmg">${cells}</div></div>
+  <div class="hstats"><div><b>${streakOf(x)}</b><small>Current streak</small></div><div><b>${bestStreak(x)}</b><small>Best streak</small></div><div><b>${total}</b><small>Total days</small></div></div>`;
+}
 
 render();
 </script>
