@@ -482,6 +482,12 @@ svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-l
 .secb .remtimes .chip{background:#0d133066}
 .secb .remtimes .chip.on{background:var(--pink)}
 .secb .bkbox{background:#0d133066}
+
+.slide-l{animation:slideL .26s ease-out}
+.slide-r{animation:slideR .26s ease-out}
+@keyframes slideL{from{transform:translateX(40px);opacity:.3}to{transform:none;opacity:1}}
+@keyframes slideR{from{transform:translateX(-40px);opacity:.3}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.slide-l,.slide-r{animation:none}}
 </style>
 </head>
 <body>
@@ -961,12 +967,38 @@ function render(){
   document.querySelectorAll('#tgtExp button').forEach(b=>b.classList.toggle('on',+b.dataset.x===xpSel));
   if(view==='week')renderWeek();else if(view==='hab')renderHab();else if(view==='buy')renderBuy();else renderExp();
 }
-$('views').addEventListener('click',e=>{
-  const b=e.target.closest('.vbtn');if(!b)return;
-  const prev=view;view=b.dataset.v;settings.view=view;save();
+const VIEWS=['week','hab','buy','exp'];
+function setView(v,dir){
+  if(v===view)return;
+  const prev=view;view=v;settings.view=view;save();
   if(prev==='week'&&view!=='week')pushLayer();else if(prev!=='week'&&view==='week')dropLayer();
   render();window.scrollTo(0,0);
+  if(dir===undefined)dir=VIEWS.indexOf(v)>VIEWS.indexOf(prev)?1:-1;
+  const el=$('v'+v[0].toUpperCase()+v.slice(1));
+  el.classList.remove('slide-l','slide-r');void el.offsetWidth;
+  el.classList.add(dir>0?'slide-l':'slide-r');
+}
+$('views').addEventListener('click',e=>{
+  const b=e.target.closest('.vbtn');if(!b)return;
+  setView(b.dataset.v);
 });
+/* swipe left / right to change screen */
+let sw=null;
+document.addEventListener('touchstart',e=>{
+  if(e.touches.length!==1){sw=null;return}
+  const t=e.touches[0], W=window.innerWidth;
+  if(document.querySelector('.sheet.on')||t.clientX<24||t.clientX>W-24||
+     e.target.closest('.catrow,.catpick,.pripick,.addbar,input,textarea')){sw=null;return}
+  sw={x:t.clientX,y:t.clientY,t:Date.now()};
+},{passive:true});
+document.addEventListener('touchend',e=>{
+  if(!sw)return;
+  const t=e.changedTouches[0], dx=t.clientX-sw.x, dy=t.clientY-sw.y, dt=Date.now()-sw.t; sw=null;
+  if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.6||dt>700)return;
+  const i=VIEWS.indexOf(view), n=i+(dx<0?1:-1);
+  if(n<0||n>=VIEWS.length)return;
+  setView(VIEWS[n],dx<0?1:-1);
+},{passive:true});
 $('tgtExp').addEventListener('click',e=>{const b=e.target.closest('button');if(b){xpSel=+b.dataset.x;render()}});
 
 /* ---- to buy ---- */
