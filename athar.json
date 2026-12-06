@@ -6,7 +6,7 @@
   "icon": "athar-icon.png",
   "c1": "#F3C6F0",
   "c2": "#121A44",
-  "version": "1.2",
+  "version": "1.3",
   "tagline": {
     "en": "Your weekly to-do notebook, sorted by priority",
     "fr": "Ton carnet de tâches de la semaine, trié par priorité",
@@ -19,19 +19,19 @@
   },
   "changes": {
     "en": [
-      "New Habits tracker with streaks, weekly goals and a 5-week view",
-      "Compact top bar with a clear Settings button",
-      "Settings grouped into simple sections"
+      "5 themes: pink & purple, ocean blue, mint green, coffee brown, graphite gray",
+      "Now in English, French and Arabic, with a full right-to-left layout in Arabic",
+      "Swipe left or right to move between Week, Habits, To buy and New exp"
     ],
     "fr": [
-      "Nouveau suivi d'habitudes avec séries, objectifs par semaine et vue sur 5 semaines",
-      "Barre du haut compacte avec un bouton Réglages bien visible",
-      "Réglages rangés en sections simples"
+      "5 thèmes : rose et violet, bleu océan, vert menthe, brun café, gris graphite",
+      "Disponible en anglais, français et arabe, avec une mise en page de droite à gauche en arabe",
+      "Glisse à gauche ou à droite pour passer de Semaine à Habitudes, À acheter et Nouvelles expériences"
     ],
     "ar": [
-      "متتبّع عادات جديد مع السلاسل والأهداف الأسبوعية وعرض لخمسة أسابيع",
-      "شريط علوي أصغر مع زر إعدادات واضح",
-      "الإعدادات مرتبة في أقسام بسيطة"
+      "5 مظاهر: وردي وبنفسجي، أزرق محيطي، أخضر نعناعي، بني قهوة، رمادي",
+      "متوفر بالعربية والفرنسية والإنجليزية، مع اتجاه كامل من اليمين إلى اليسار بالعربية",
+      "اسحب يمينًا أو يسارًا للتنقل بين الأسبوع والعادات والمشتريات والتجارب"
     ]
   }
 }
