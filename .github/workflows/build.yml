@@ -64,4 +64,3 @@ jobs:
           name: Build ${{ github.run_number }}
           files: ${{ github.event.repository.name }}.apk
           make_latest: true
-          
